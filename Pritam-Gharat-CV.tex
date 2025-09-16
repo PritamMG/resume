@@ -1,0 +1,296 @@
+\documentclass[a4paper,10pt]{article}
+%-----------------------------------------------------------
+\usepackage[top=0.75in, bottom=0.75in, left=0.55in, right=0.85in]{geometry}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{palatino}
+\fontfamily{SansSerif}
+\selectfont
+
+\usepackage[T1]{fontenc}
+\usepackage[ansinew]{inputenc}
+% \usepackage{helvetica}
+% \usepackage{array}
+\usepackage{color}
+
+\usepackage{hyperref}
+
+\definecolor{mygrey}{gray}{0.90}
+\textheight=9.75in
+\raggedbottom
+% \raggedright
+\setlength{\tabcolsep}{0in}
+\newcommand{\isep}{-2 pt}
+\newcommand{\lsep}{-0.5cm}
+\newcommand{\psep}{-0.6cm}
+\renewcommand{\labelitemii}{$\circ$}
+% Adjust margins
+%\addtolength{\oddsidemargin}{-0.375in}
+%\addtolength{\evensidemargin}{-0.375in}
+%\addtolength{\textwidth}{1.75in}
+%\addtolength{\topmargin}{0.1375in}
+%\addtolength{\textheight}{1.75in}
+\pagestyle{empty}
+%-----------------------------------------------------------
+%Custom commands
+\newcommand{\resitem}[1]{\item #1 \vspace{-2pt}}
+\newcommand{\resheading}[1]{\hspace{-.5cm}{\small \colorbox{mygrey}{\begin{minipage}{0.99\textwidth}{\textbf{#1 \vphantom{p\^{E}}}}\end{minipage}}}}
+%%\newcommand{\resheading}[1]{{\small \colorbox{mygrey}{\begin{minipage}{0.975\textwidth}{\textbf{#1 \vphantom{p\^{E}}}}\end{minipage}}}}
+\newcommand{\ressubheading}[3]{
+\begin{tabular*}{6.62in}{l @{\extracolsep{\fill}} r}
+	\textsc{{\textbf{#1}}} & \textsc{\textit{[#2]}} \\
+\end{tabular*}\vspace{-8pt}}
+% \textit{#3} &  \\
+%-----------------------------------------------------------
+
+\begin{document}
+\setlength{\tabcolsep}{28pt}
+%%\begin{center}
+\begin{tabular}{ll}
+\hspace{-1.5cm}
+	{\bf Pritam Gharat} (She/Her) & \hspace{4.4cm} Email \hspace{.6cm} pritam01gharat@gmail.com
+\\
+\hspace{-1.5cm}
+{\bf Microsoft Research, India} 
+& \hspace{4.4cm} LinkedIn \hspace{.1cm} linkedin.com/in/Pritam-Gharat 
+\\
+\hspace{-1.5cm}
+& \hspace{4.4cm} Mobile \hspace{.4cm} 9867383270
+\\
+\hspace{-1.5cm}
+& \hspace{4.4cm} Web \hspace{.8cm} https://pritammg.github.io/
+\\
+\end{tabular}
+\rule{0em}{.5em}
+\hrule
+%%\end{center}
+
+%%\resheading{\textbf{\large Objectives}}
+%%\rule{1.4em}{0em}\rule{0em}{1em} Seeking research opportunities in the broad area of programming languages. Current experience is in Compilers, Program Analysis.
+%%\\
+
+\resheading{\textbf{\large Research Interests}}
+\rule{1.4em}{0em}\rule{0em}{1.3em} Compilers, Program Analysis, Programming languages, Software Engineering.
+\\
+
+\resheading{\textbf{\large Objective}}
+\rule{1.4em}{0em}\rule{0em}{1.3em} Designing new program analyses and applications of program analyses have been the heart of my research pursuit. 
+%%My Ph.D. thesis focused on designing a scalable and precise pointer analysis. 
+%%My work at Microsoft Research and Imperial College, London focused on application of program analysis for effective bug detection. 
+I wish to explore applications that use program analysis techniques to complement techniques for verification, validation, bug finding, etc. 
+%%I hope to find such opportunities at Intel.
+\\
+
+\resheading{\textbf{\large Experience}} %%[\lsep]
+\begin{itemize}
+	\item \textbf{Post-Doctoral Researcher} in Microsoft Research, India \textit{(Sep '21 - Present)}
+	\item \textbf{Research Associate} in Department of Computing, Imperial College, London \textit{(Aug '18 - Jul '21)}
+%%	\item \textbf{Invited Speaker} at Summer School for Pointer Analysis, IIT Bombay \textit{(Jul '22)}
+	\item \textbf{Teaching Assistant} in Department of Computing, Imperial College \textit{(Oct '19 - Jan '20)} 
+	\item \textbf{Teaching Assistant} in CSE Department, IIT Bombay \textit{(Aug '11 - Aug '18)} 
+	\item \textbf{System Administrator}, Amdocs DVCI, Pune \textit{(Jul '10 - Jun '11)}.
+%%	\item Worked on Technologies like \textbf{HP DataProtector}, \textbf{HP MC ServiceGuard} for Clustering.
+\end{itemize}
+
+\resheading{\textbf{\large Education}}
+\begin{itemize}
+\item \textbf{Ph.D.} in Computer Science \& Engineering, IIT Bombay \textit{(Jun '13 - Jul '18)} \\
+	Thesis Title: {\em Generalized Points-to Graph: A New Abstraction of Memory in Presence of Pointers} \\
+	Advisor: Prof. Uday P. Khedker 
+\item \textbf{M.Tech.} in Computer Science \& Engineering, IIT Bombay \textit{(Jul '11 - Jun '13)}
+\item \textbf{B.E.} in Computer Science \& Engineering, Mumbai University \textit{(Jun '06 -  May '10)}	
+\end{itemize}
+
+\resheading{\textbf{\large Publications}}
+\begin{itemize}
+\item \textit{Combining Static Analysis Error Traces with Dynamic Symbolic Execution (Experience Paper)}. Frank Busse, Pritam M. Gharat, 
+Cristian Cadar, Alastair Donaldson. ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA) 2022. 
+\item \textit{Generalized Points-to Graph: A New Abstraction of Memory in Presence of Pointers}. Pritam M. Gharat, 
+Uday P. Khedker, Alan Mycroft. ACM Transactions on Programming Languages and Systems (TOPLAS) 2020.
+\item \textit{Flow- and Context-Sensitive Points-to Analysis using Generalized Points-to Graphs}. Pritam M. Gharat,
+Uday P. Khedker, Alan Mycroft. 23rd Static Analysis Symposium (SAS) 2016.
+\item \textit{Inference of Resource Management Specifications}.
+Narges Shadab, Pritam M. Gharat, Shrey Tiwari, Michael Ernst, Martin Kellogg, Akash Lal, Manu Sridharan, Shuvendu Lahiri -- Under review. 
+\item \textit{CoS-SSA: SSA for Context-Sensitive Interprocedural Analysis}. Pritam M. Gharat,
+Uday P. Khedker, Alan Mycroft -- Under preparation (target deadline -- July).
+\item \textit{Resource Leak Checker for C\# code using CodeQL}.
+Pritam M. Gharat, Narges Shadab, Shrey Tiwari, Akash Lal, Shuvendu Lahiri -- Under preparation (target deadline -- August).
+\end{itemize}
+
+
+\resheading{\textbf{\large Projects}}
+\begin{itemize}
+	\item \textbf{Inference of Resource Management Specifications} \\
+		\textit{(In Collaboration With Narges Shadab (UCR), Manu Sridharan (UCR), Michael Ernst (UW), Martin Kellogg (NJIT), Shrey Tiwari (MSR), Akash Lal (MSR), Shuvendu Lahiri (MSR) (Sep. '21 - Present))}
+	\begin{itemize}
+	\item Developed an annotation-based modular resource leak checker in CodeQL for C\# code.
+	\item Designed a fixed-point algorithm for automatic inference of annotations for the analysis.
+	\end{itemize}
+	\item \textbf{Combining Static Analysis Error Traces with Dynamic Symbolic Execution} \\
+	\textit{(In Collaboration With Frank Busse, Cristian Cadar, Alistair Donaldson at Imperial College (May '19 - Jul '21))}
+	\begin{itemize}
+	\item The goal of this work was efficient detection of bugs by combining static analysis and dynamic symbolic execution.
+	\item Worked on Clang Static Analyzer and Infer (static analyzers) and KLEE (dynamic symbolic execution tool). 
+	\item Customized the search strategy of KLEE to explore only paths that agree
+		with the static information, effectively detecting the bugs faster.
+	\item This work was published in ISSTA 2022.
+	\end{itemize}
+	\item \textbf{Generalized Points-to Graph: A New Abstraction of Memory in Presence of Pointers} \\
+		\textit{(Ph.D. Thesis under the guidance of Prof. Uday Khedker (IITB) (Jun '13 - Jul '18))}
+	\begin{itemize}
+	\item Designed and developed a summary-based flow- and context-sensitive pointer analysis in GCC.
+	\item Introduced the concept of Generalized Points-to Graph
+	(GPG) as a new representation of a compact and yet precise procedure summary for scalable 
+	pointer analysis. 
+	\item The implementation for GPG-based pointer analysis scaled to 158kLoC for C programs.
+	\item This work was published in SAS 2016 and TOPLAS 2020.
+	\end{itemize}	
+	\item \textbf{CoS-SSA: Context-Sensitive Interprocedural SSA} \\
+		\textit{(In Collaboration with Prof. Uday Khedker (IITB) and Prof. Alan Mycroft (University of Cambridge) (Sep '21 - Present))}
+	\begin{itemize}
+	\item Proposing an interprocedural SSA form, called the \emph{context-sensitive SSA} (aka CoS-SSA),
+	that overcomes the limitations of traditional intraprocedural SSA 
+	by constructing SSA variables
+	for scalars and pointers that may be global or address-taken local.
+	\item The way traditional SSA brings in flow sensitivity for free for program analysis, CoS-SSA brings both flow and context sensitivity for free for program analysis.
+	\end{itemize}
+	\item \textbf{Improving Interprocedural Analysis} \\
+		\textit{(M.Tech + Ph.D. Dual Degree Research Proposal, guided by Prof. Uday Khedker (IITB), (Oct '12 - Dec '12))}
+	\begin{itemize}
+		\item Reforming Value Based Call Strings Method by eliminating the re-processing of flow functions 
+			and improving the efficiency.
+		\item Proposed a variant to $k$-CFA called as Var-k-CFA for higher order languages by building an analogy between
+			Var-k-CFA and Value Based Call Strings Method.
+	\end{itemize}
+%%	\item \textbf{Static Analysis of Object Oriented Languages} \\
+%%	\textit{(M.Tech. Seminar, guided by Prof. Uday Khedker, Jan '12 - May '12)}
+%%	\begin{itemize}
+%%		\item A study of several static analyses designed for Object Oriented Languages that include Class Hierarchy Analysis, 
+%%			Pointer Analysis, Escape Analysis, Type Analysis.
+%%	\end{itemize}
+%%	\item \textbf{Discovering use of Pointer Information in GCC} \textit{(GCC Project, Spring '11)}
+%%	\begin{itemize}
+%%		\item Points-to information generated by Pointer Analysis is used by other static analyses to perform further
+%%optimizations for better precision. The goal of the project was to discover how the points-to information is used by other optimizations in GCC.
+%%	\end{itemize}
+%%	\item \textbf{Implementation of GVN PRE} \\ 
+%%	\textit{(Course Project in Advanced Compilers, Autumn '12)}
+%%	\begin{itemize}
+%%		\item Implemented GVN PRE in Jikes RVM. Studied dynamic compilation and adaptive optimization system in Jikes RVM.	
+%%	\end{itemize}
+%%	\item \textbf{Implementation of various classification, clustering and apriori Machine learning algorithms} \textit{(Machine
+%%Learning, Autumn 2011)}
+%%	\begin{itemize}
+%%		\item Implemented Non-probabilistic classifier - ID3 and a Probabilistic Classifier - Naive Bayes, 
+%%			Agglomerative Hierarchical Clustering, K-means Clustering.
+%%		\item Tested these implementations on 20 News groups dataset http://people.csail.mit.edu/jrennie/20Newsgroups/
+%%and computed their accuracy percentages.
+%%	\end{itemize}
+%%	\item \textbf{Message Passing Protocol} \textit{(Advanced Machine Learning, Spring 2011)}
+%%	\begin{itemize}
+%%		\item Performed Triangulation and Junction Tree creation for Undirected Graphs and implemented Mes-
+%%sage passing algorithm for MAP and Sum Query on Graphical Models.
+%%	\end{itemize}
+	\item \textbf{GIS Network Analysis} \\ 
+	\textit{(B.E. Project, 2010)}
+	\begin{itemize}
+		\item Added features to the Network Analysis module of GRAM++, a GIS based software developed at Bhugol GIS Pvt. Ltd., CSRE, IIT Bombay.
+			The module is used for solving spatial problems such as Transportation, Resource Allocation and Distribution.
+		\item Implemented efficient algorithms such as Service Area, Closest Facility, Traveling Salesman Problem, Location-
+Allocation Facility in GRAM++. 
+	\end{itemize}
+\end{itemize}
+
+\resheading{\textbf{\large Honours and Distinctions}}
+\begin{itemize}
+	\item TCS Research Fellowship \textit{(Jul '13 - Jul '18)}.
+	\item Sir Ratan Tata Trust Merit scholarship for two consecutive years - \textit{2008} and \textit{2009} for excellence in academics.
+	\item Best Student Award from Tata Consultancy Services \textit{(2010)}.
+	\item Ranked 82 in Gate 2011.
+\end{itemize}
+
+
+%%\resheading{\textbf{\large An Overview of the Work Done in Ph.D.}}
+%%\rule{0em}{1.5em} 
+%%\rule{1.4em}{0em} My Ph.D. thesis proposes the concept of Generalized Points-to Graphs
+%%(GPGs) as a new representation of procedure summaries for scalable flow- and context-sensitive
+%%points-to analysis. Given a static abstraction of memory (represented by the pointers and the
+%%locations that they point to) before a call to a procedure, GPGs represent a memory transformer
+%%that allows one to compute the memory after the call. Interestingly, GPGs also represent a static
+%%abstraction of memory. This is analogous to a matrix which can be seen both as a transformer (in
+%%linear translation space) and as an absolute value.
+%%
+%%By construction, GPGs are compact and yet precise procedure summaries. They achieve the
+%%seemingly conflicting goals of compactness and precision simultaneously, by retaining just enough
+%%control flow information so that soundness is not violated and no loss of precision occurs.
+%%
+%%GPGs succeed because they exploit the smallness and sparsity of points-to
+%%information. Towards this end, they undergo extensive optimizations that exploit and minimize
+%%data dependence thereby minimizing the need of maintaining control flow. 
+%%
+%%Our quest for scalability of points-to analysis leads to the following insight: The 
+%%real killer of scalability in an analysis is not the amount of data
+%%but the amount of control flow that it may be subjected to in search of precision.
+%%
+%%The effectiveness of GPGs lies in the fact that they 
+%%discard as much control flow as possible without losing precision (i.e., by
+%%preserving data dependence without over-approximation).
+%%The implementation for GPG-based flow- and context-sensitive analysis scaled to 158kLoC for C programs.
+%%\\
+%%
+%%\resheading{\textbf{\large Experience as a Teaching Assistant}}
+%%\rule{1.4em}{0em}\rule{0em}{1em} I have worked as a TA for courses such as Computer Programming and Utilization, 
+%%Implementation of Programming Languages, Design and Implementation of Gnu Compiler Generation Framework, Program Analysis, Advanced Compilers. 
+%%I also worked as a TA for the workshop on Essential Abstractions in GCC and Winter School in Software Engineering.
+%%\\
+%%
+%%
+
+
+\resheading{\textbf{\large Service}}
+\rule{1.4em}{0em}\rule{0em}{1.3em}
+\begin{minipage}[t]{8cm}
+\begin{itemize}
+	\item CAV 2023 (Artifact evaluation)
+	\item ISSTA 2021 (Artifact evaluation)
+	\item SAS 2020 (Artifact evaluation)
+\end{itemize}
+\end{minipage}
+\begin{minipage}[t]{8cm}
+\begin{itemize}
+	\item CGO 2021 (Artifact evaluation)
+	\item PLDI 2020 (External review committee)
+\end{itemize}
+\end{minipage}
+
+%%\resheading{\textbf{\large References}}
+%%\rule{1.4em}{0em}\rule{0em}{1.3em} Will be provided when required.
+
+%%\resheading{\textbf{\large Certifications}}
+%%\begin{itemize}
+%%	\item Red Hat Enterprise Linux (RHEL) 5.5 Certified Engineer
+%%	\item HP-UX 11i v3 Certified System Administrator
+%%	\item IBM Certified System Administrator - AIX 6.1
+%%\end{itemize}
+%%
+
+%%\resheading{\textbf{\large Courses Taken}}
+%%Program Analysis, Foundations of Machine Learning, Parallelizing Compilers, Advanced Computer Archi-
+%%tecture, Advanced Machine Learning, Philosophy of Minds, Number Theory and Cryptography, Design and
+%%Implementation of Gnu Compiler Generation Framework, Advanced Compilers, Introduction to Geospa-
+%%tial Technologies, Functional Programming
+%%
+%%\resheading{\textbf{\large Technical Skills}} 
+%%\begin{itemize}
+%%	\item \textbf{Programming Languages:} C, C++, VC++, Core Java, JSP
+%%	\item \textbf{Scripting Languages:} Python, Shell
+%%	\item \textbf{Web Technologies:} CSS, HTML, PHP
+%%	\item \textbf{Operating Systems:} Red Hat Linux, HP-UX, IBM AIX
+%%	\item \textbf{Database:} Oracle, MySQL
+%%	\item \textbf{Tools:} Eclipse, L A TEX, Beamer
+%%\end{itemize}
+\end{document}
+
+(a) area of interest
+(b) an overview of the work done in Ph.D.
+There could also be a one page abstract of your Ph.D. at the end of the CV

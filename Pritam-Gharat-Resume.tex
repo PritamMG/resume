@@ -1,0 +1,136 @@
+
+% !TEX program = pdflatex
+\documentclass[11pt,a4paper]{article}
+
+% --- Packages ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{array}
+\usepackage{titlesec}
+\usepackage{parskip}
+
+% --- Hyperref setup ---
+\hypersetup{
+  colorlinks=true,
+  urlcolor=blue,
+  linkcolor=black,
+  citecolor=black,
+  pdfauthor={Pritam Gharat},
+  pdftitle={Curriculum Vitae - Pritam Gharat}
+}
+
+% --- Section formatting ---
+\titleformat{\section}{\large\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{8pt plus 4pt minus 2pt}{4pt}
+
+% --- Helpers ---
+\newcommand{\sep}{\;\textbar\;}
+\newcommand{\role}[2]{\textbf{#1}\hfill \textit{#2}}% role + dates
+\newcommand{\place}[1]{\hspace*{.5em}\textit{#1}}% location/affiliation
+
+\begin{document}
+
+% ===== Header =====
+\begin{center}
+  {\LARGE \textbf{Pritam Gharat}}\\[2pt]
+  Senior Researcher\,\sep Microsoft Research, India\\[4pt]
+  Pronouns: She/Her
+\end{center}
+
+\vspace{0.5em}
+\noindent\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}l@{}}
+  Email: \href{mailto:pritamgharat@microsoft.com}{pritamgharat@microsoft.com} & Alt: \href{mailto:pritam01gharat@gmail.com}{pritam01gharat@gmail.com} \\
+  Mobile: +91-98673 83270 & LinkedIn: \href{https://linkedin.com/in/Pritam-Gharat}{linkedin.com/in/Pritam-Gharat} \\
+  Web: \href{https://www.microsoft.com/en-us/research/people/pritamgharat/}{microsoft.com/en-us/research/people/pritamgharat/} & \\
+\end{tabular*}
+
+\vspace{0.75em}
+\hrule
+\vspace{0.75em}
+
+% ===== Research Interests =====
+\section*{Research Interests}
+Compilers, Program Analysis, Programming Languages, Software Engineering.
+
+% ===== Objective =====
+\section*{Objective}
+Designing new program analyses and applications of program analyses have been the heart of my research pursuit. I wish to explore applications that use program analysis techniques to complement techniques for verification, validation, software engineering.
+
+% ===== Experience =====
+\section*{Experience}
+\begin{itemize}[leftmargin=1.2em]
+  \item \role{Senior Researcher}{Mar '24 -- Present} \\ \place{Microsoft Research, India}
+  \item \role{Post-Doctoral Researcher}{Sep '21 -- Feb '24} \\ \place{Microsoft Research, India}
+  \item \role{Research Associate}{Aug '18 -- Jul '21} \\ \place{Department of Computing, Imperial College London}
+  \item \role{Invited Speaker}{Jul '22} \\ \place{Summer School for Pointer Analysis, IIT Bombay}
+  \item \role{Teaching Assistant}{Aug '11 -- Aug '18} \\ \place{CSE Department, IIT Bombay}
+  \item \role{Teaching Assistant}{Oct '19 -- Jan '20} \\ \place{Department of Computing, Imperial College}
+\end{itemize}
+
+% ===== Education =====
+\section*{Education}
+\begin{itemize}[leftmargin=1.2em]
+  \item \role{Ph.D. in Computer Science \& Engineering}{Jun '13 -- Jul '18} \\ \place{IIT Bombay}\\
+        Thesis Title: \textit{Generalized Points-to Graph: A New Abstraction of Memory in Presence of Pointers}\\
+        Advisor: Prof. Uday P. Khedker
+  \item \role{M.Tech. in Computer Science \& Engineering}{Jul '11 -- Jun '13} \\ \place{IIT Bombay}
+  \item \role{B.E. in Computer Science \& Engineering}{Jun '06 -- May '10} \\ \place{Mumbai University}
+\end{itemize}
+
+% ===== Publications =====
+\section*{Publications}
+\begin{itemize}[leftmargin=1.2em]
+  \item \textit{Inference of Resource Management Specifications}. Narges Shadab, Pritam M. Gharat, Shrey Tiwari, Michael Ernst, Martin Kellogg, Akash Lal, Shuvendu Lahiri, Manu Sridharan. Object Oriented Programming Systems Languages and Applications (OOPSLA) 2023.
+  \item \textit{Combining Static Analysis Error Traces with Dynamic Symbolic Execution (Experience Paper)}. Frank Busse, Pritam M. Gharat, Cristian Cadar, Alastair Donaldson. ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA) 2022.
+  \item \textit{Generalized Points-to Graph: A New Abstraction of Memory in Presence of Pointers}. Pritam M. Gharat, Uday P. Khedker, Alan Mycroft. ACM Transactions on Programming Languages and Systems (TOPLAS) 2020.
+  \item \textit{Flow- and Context-Sensitive Points-to Analysis using Generalized Points-to Graphs}. Pritam M. Gharat, Uday P. Khedker, Alan Mycroft. 23rd Static Analysis Symposium (SAS) 2016.
+  \item \textit{CoS-SSA: SSA for Context-Sensitive Interprocedural Analysis}. Pritam M. Gharat, Uday P. Khedker, Alan Mycroft -- Under review.
+  \item \textit{Excursions in Pointer Analysis}. Uday P. Khedker, Pritam M. Gharat -- Book under preparation.
+\end{itemize}
+
+% ===== Projects =====
+\section*{Projects}
+\begin{itemize}[leftmargin=1.2em]
+  \item \textbf{Inference of Resource Management Specifications} (In collaboration with Narges Shadab (UCR), Manu Sridharan (UCR), Michael Ernst (UW), Martin Kellogg (NJIT), Shrey Tiwari (MSR), Akash Lal (MSR), Shuvendu Lahiri (MSR); Sep. '21 -- Jul '23)\\
+  Developed an annotation-based modular resource leak checker in CodeQL for C\# code. Designed a fixed-point algorithm for automatic inference of annotations for the analysis. This work was published in OOPSLA 2023.
+
+  \item \textbf{Combining Static Analysis Error Traces with Dynamic Symbolic Execution} (In collaboration with Frank Busse, Cristian Cadar, Alistair Donaldson at Imperial College; May '19 -- Jul '21)\\
+  The goal of this work was efficient detection of bugs by combining static analysis and dynamic symbolic execution. Worked on Clang Static Analyzer and Infer (static analyzers) and KLEE (dynamic symbolic execution tool). Customized the search strategy of KLEE to explore only paths that agree with the static information, effectively detecting the bugs faster. This work was published in ISSTA 2022.
+
+  \item \textbf{Generalized Points-to Graph: A New Abstraction of Memory in Presence of Pointers} (Ph.D. thesis under the guidance of Prof. Uday Khedker at IIT Bombay; Jun '13 -- Jul '18)\\
+  Designed and developed a summary-based flow- and context-sensitive pointer analysis in GCC. Introduced the concept of Generalized Points-to Graph (GPG) as a new representation of a compact and yet precise procedure summary for scalable pointer analysis. The implementation for GPG-based pointer analysis scaled to 158kLoC for C programs. This work was published in SAS 2016 and TOPLAS 2020.
+
+  \item \textbf{CoS-SSA: Context-Sensitive Interprocedural SSA} (In collaboration with Prof. Uday Khedker and Prof. Alan Mycroft (University of Cambridge); Sep '21 -- Present)\\
+  Proposing an interprocedural SSA form, called the \textit{context-sensitive SSA} (aka CoS-SSA), that overcomes the limitations of traditional intraprocedural SSA by constructing SSA variables for scalars and pointers that may be global or address-taken local. The way traditional SSA brings in flow sensitivity for free for program analysis, CoS-SSA brings both flow and context sensitivity for free for program analysis.
+
+  \item \textbf{Improving Interprocedural Analysis} (M.Tech + Ph.D. Dual Degree Research Proposal, guided by Prof. Uday Khedker; Oct '12 -- Dec '12)\\
+  Reforming Value Based Call Strings Method by eliminating the re-processing of flow functions and improving the efficiency. Proposed a variant to k-CFA called Var-k-CFA for higher order languages by building an analogy between Var-k-CFA and Value Based Call Strings Method.
+\end{itemize}
+
+% ===== Honours and Distinctions =====
+\section*{Honours and Distinctions}
+\begin{itemize}[leftmargin=1.2em]
+  \item TCS Research Fellowship (Jul '13 -- Jul '18).
+  \item Sir Ratan Tata Trust Merit scholarship for two consecutive years -- 2008 and 2009 -- for excellence in academics.
+  \item Best Student Award from Tata Consultancy Services (2010).
+  \item Ranked 82 in GATE 2011.
+\end{itemize}
+
+% ===== Service =====
+\section*{Service}
+\begin{itemize}[leftmargin=1.2em]
+  \item ISEC 2025 (Program committee)
+  \item ISEC 2024 (Program committee)
+  \item CAV 2023 (Artifact evaluation)
+  \item ISSTA 2021 (Artifact evaluation)
+  \item SAS 2020 (Artifact evaluation)
+  \item TACAS 2024 (Artifact evaluation)
+  \item CGO 2021 (Artifact evaluation)
+  \item PLDI 2020 (External review committee)
+\end{itemize}
+
+\end{document}

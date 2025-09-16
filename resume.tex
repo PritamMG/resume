@@ -1,0 +1,184 @@
+\documentclass[a4paper,10pt]{article}
+%-----------------------------------------------------------
+\usepackage[top=0.75in, bottom=0.75in, left=0.55in, right=0.85in]{geometry}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{palatino}
+\fontfamily{SansSerif}
+\selectfont
+
+\usepackage[T1]{fontenc}
+\usepackage[ansinew]{inputenc}
+% \usepackage{helvetica}
+% \usepackage{array}
+\usepackage{color}
+
+\usepackage{hyperref}
+
+\definecolor{mygrey}{gray}{0.90}
+\textheight=9.75in
+\raggedbottom
+% \raggedright
+\setlength{\tabcolsep}{0in}
+\newcommand{\isep}{-2 pt}
+\newcommand{\lsep}{-0.5cm}
+\newcommand{\psep}{-0.6cm}
+\renewcommand{\labelitemii}{$\circ$}
+% Adjust margins
+%\addtolength{\oddsidemargin}{-0.375in}
+%\addtolength{\evensidemargin}{-0.375in}
+%\addtolength{\textwidth}{1.75in}
+%\addtolength{\topmargin}{0.1375in}
+%\addtolength{\textheight}{1.75in}
+\pagestyle{empty}
+%-----------------------------------------------------------
+%Custom commands
+\newcommand{\resitem}[1]{\item #1 \vspace{-2pt}}
+\newcommand{\resheading}[1]{{\small \colorbox{mygrey}{\begin{minipage}{0.975\textwidth}{\textbf{#1 \vphantom{p\^{E}}}}\end{minipage}}}}
+\newcommand{\ressubheading}[3]{
+\begin{tabular*}{6.62in}{l @{\extracolsep{\fill}} r}
+	\textsc{{\textbf{#1}}} & \textsc{\textit{[#2]}} \\
+\end{tabular*}\vspace{-8pt}}
+% \textit{#3} &  \\
+%-----------------------------------------------------------
+
+\begin{document}
+\hspace{0.5cm}\\
+\hspace{0.5cm}\\
+\hspace{0.5cm}\\
+\hspace{0.5cm}\\
+\hspace{0.5cm}\\
+\hspace{0.5cm}\\
+\hspace{0.5cm}\\
+\hspace{0.5cm}\\
+\hspace{0.5cm}\\
+\hspace{0.5cm}\\
+\hspace{0.5cm}\\
+\hspace{0.5cm}\\
+\hspace{0.5cm}\\
+\hspace{0.5cm}\\[-0.2cm]
+
+\resheading{\textbf{\large Achievements and Participations}}
+\begin{itemize}
+	\item Received Sir Ratan Tata Trust Merit scholarship for two consecutive years - 2008 and 2009 for excellence in academics.
+	\item Received ``Best Student Award'' from Tata Consultancy Services (2010).
+	\item Designed a web application - ``Personalized News Reader'' for HackU, a 36 hours competition organized by Yahoo (July 2012).
+	\item Receiving TCS Research Fellowship as partial Ph.D. funding.
+\end{itemize}
+
+\resheading{\textbf{\large PUBLICATIONS}}
+\begin{itemize}
+\item \textbf{Accepted}
+\begin{itemize}
+\item ``Flow- and Context-Sensitive Points-to Analysis using Generalized Points-to Graphs'', \textbf{Pritam M. Gharat}, 
+Uday P. Khedker, Alan Mycroft, 23rd Static Analysis Symposium (SAS) 2016.
+\end{itemize}
+\item \textbf{Submitted}
+\begin{itemize}
+\item ``Generalized Points-to Graph: A New Abstraction of Memory in Presence of Pointers'', \textbf{Pritam M. Gharat}, 
+Uday P. Khedker, Alan Mycroft, ACM Transactions on Programming Languages and Systems (TOPLAS) 2018.
+\end{itemize}
+%%\end{itemize}
+\end{itemize}
+
+\resheading{\textbf{\large Work Experience and Professional Responsibilities (11 months)}} %%[\lsep]
+\begin{itemize}
+	\item[] \textbf{System Administrator, Amdocs DVCI, Pune.} \emph{(July 2010 - June 2011)}
+	\item \textbf{Roles and Responsibilities included:}
+	\begin{itemize}
+		\item Provide 24x7 support for Production Servers running on \textbf{Red Hat Linux}, \textbf{HP-UX} and \textbf{Solaris}
+		\item Installation and Maintenance of Servers
+		\item Develop scripts for Automating Backups
+		\item Manage user accounts, permissions, and daily backups
+	\end{itemize}
+	\item Worked on Technologies like \textbf{HP DataProtector}, \textbf{HP MC ServiceGuard} for Clustering
+%%	\item Worked for clients like \textbf{Sprint}, \textbf{MetroPCS}, \textbf{Mobilicity}, \textbf{Clearwire}, \textbf{Telkomsel}
+\end{itemize}
+
+\resheading{\textbf{\large Certifications}}
+\begin{itemize}
+	\item Red Hat Enterprise Linux (RHEL) 5.5 Certified Engineer
+	\item HP-UX 11i v3 Certified System Administrator
+	\item IBM Certified System Administrator - AIX 6.1
+\end{itemize}
+
+\resheading{\textbf{\large Major Projects and Seminar}}
+\begin{itemize}
+	\item \textbf{Flow- and Context-Sensitive Points-to Analysis using Generalized Points-to Graphs} \\
+	\textit{(Ph.D. Work, guided by Prof. Uday Khedker, Dec '12 - Ongoing)}
+	\begin{itemize}
+		\item A flow- and context-sensitive points-to analysis by constructing 
+			summary flow functions for procedures in the form of \textbf{Generalized Points-to Graphs (GPGs)}.
+		\item GPGs generalize the concept of points-to relations by using the counts of indirection levels leaving the unknown locations implicit.
+		\item Empirical measurements on SPEC benchmarks show that GPG-based points-to analysis scales upto 158 kLoC 
+			(compared to 35 kLoC reported by liveness-based points-to analysis). 
+	\end{itemize}
+	\item \textbf{Improving Interprocedural Analysis} \\
+	\textit{(M.Tech + Ph.D. Dual Degree Research Proposal, guided by Prof. Uday Khedker, Oct '12 - Dec '12)}
+	\begin{itemize}
+		\item Reforming \textbf{Value Based Call Strings Method by} eliminating the reprocessing of flow functions 
+			and improving the efficiency.
+		\item Proposed a variant to $k$-CFA called as \textbf{Var-k-CFA} for higher order languages. An analogy between
+			Var-k-CFA and Value Based Call Strings Method has been built.
+	\end{itemize}
+	\item \textbf{Static Analysis of Object Oriented Languages} \\
+	\textit{(M.Tech. Seminar, guided by Prof. Uday Khedker, Jan '12 - May '12)}
+	\begin{itemize}
+		\item A study of several static analyses designed for Object Oriented Languages that include \textbf{Class Hierarchy Analysis}, 
+			\textbf{Pointer Analysis}, \textbf{Escape Analysis}, \textbf{Type Analysis}.
+	\end{itemize}
+\end{itemize}
+
+\resheading{\textbf{\large Other Projects}} 
+\begin{itemize}
+	\item \textbf{Discovering use of Pointer Information in GCC} \textit{(GCC Project, Spring 2011)}
+	\begin{itemize}
+		\item Points-to information generated by Pointer Analysis is used by other static analyses to perform further
+optimizations for better precision. The goal of the project was to discover how the points-to information is used by other optimizations in GCC.
+	\end{itemize}
+	\item \textbf{Implementation of GVN PRE} \textit{(Advanced Compilers, Autumn 2012)}
+	\begin{itemize}
+		\item Implemented GVN PRE in Jikes RVM. Studied dynamic compilation and adaptive optimization system in Jikes RVM.	
+	\end{itemize}
+	\item \textbf{Implemetation of various classification, clustering and apriori Machine learning algorithms} \textit{(Machine
+Learning, Autumn 2011)}
+	\begin{itemize}
+		\item Implemented Non-probabilistic classifier - \textbf{ID3} and a Probabilistic Classifier - \textbf{Naive Bayes}, 
+			\textbf{Agglomerative Hierarchical Clustering}, \textbf{K-means Clustering}.
+		\item Tested these implementations on 20 News groups dataset \textbf{http://people.csail.mit.edu/jrennie/20Newsgroups/}
+and computed their accuracy percentages.
+	\end{itemize}
+	\item \textbf{Message Passing Protocol} \textit{(Advanced Machine Learning, Spring 2011)}
+	\begin{itemize}
+		\item Performed \textbf{Triangulation} and \textbf{Junction Tree} creation for Undirected Graphs and implemented Mes-
+sage passing algorithm for \textbf{MAP} and \textbf{Sum Query} on Graphical Models.
+	\end{itemize}
+	\item \textbf{GIS Network Analysis} \textit{(B.E. Project, 2010)}
+	\begin{itemize}
+		\item Implemented algorithms for \textbf{Service Area}, \textbf{Closest Facility}, \textbf{Traveling Salesman Problem}, \textbf{Location-
+Allocation Facility in Network Analysis Module of GRAM++}, a GIS based software developed at \textbf{Bhugol GIS Pvt. Ltd., CSRE, IIT Bombay}.
+		\item Enhanced Network Analysis module for solving spatial problems such as Transportation, Resource
+Allocation and Distribution.
+	\end{itemize}
+\end{itemize}
+
+%%\resheading{\textbf{\large Courses Taken}}
+%%Program Analysis, Foundations of Machine Learning, Parallelizing Compilers, Advanced Computer Archi-
+%%tecture, Advanced Machine Learning, Philosophy of Minds, Number Theory and Cryptography, Design and
+%%Implementation of Gnu Compiler Generation Framework, Advanced Compilers, Introduction to Geospa-
+%%tial Technologies, Functional Programming
+%%
+\resheading{\textbf{\large Technical Skills}} 
+\begin{itemize}
+	\item \textbf{Programming Languages:} C, C++, VC++, Core Java, JSP
+	\item \textbf{Scripting Languages:} Python, Shell
+	\item \textbf{Web Technologies:} CSS, HTML, PHP
+	\item \textbf{Operating Systems:} Red Hat Linux, HP-UX, IBM AIX
+	\item \textbf{Database:} Oracle, MySQL
+	\item \textbf{Tools:} Eclipse, L A TEX, Beamer
+\end{itemize}
+\end{document}
+
+(a) area of interest
+(b) an overview of the work done in Ph.D.
+There could also be a one page abstract of your Ph.D. at the end of the CV
